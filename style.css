@@ -1,0 +1,10 @@
+html, body {
+  margin: 0;
+  padding: 0;
+    background-color:rgb(200, 219, 183);
+}
+
+canvas {
+  display: block;
+  margin:auto;
+}
